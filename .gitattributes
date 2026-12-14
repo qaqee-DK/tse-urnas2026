@@ -1,0 +1,5 @@
+# Texto sempre com LF no repositório e na cópia de trabalho (o projeto é editado em Windows)
+* text=auto eol=lf
+*.png binary
+*.parquet binary
+*.zip binary

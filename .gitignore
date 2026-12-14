@@ -1,0 +1,37 @@
+# Dados oficiais do TSE (grandes; baixados com src/tse_dw_zips.py ou do portal de dados abertos)
+data/
+
+# Material antigo
+_OLD/
+
+# Artigo e suas figuras: escritos e revisados à mão, publicados fora do repositório
+results-paper/
+
+# Notebooks executados: são gerados por build_tse_log_nb.py / build_tse_cmp_nb.py
+# e as saídas trazem títulos de mesário (dados pessoais)
+*.ipynb
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Caches e temporários
+*.parquet
+*.arrow
+*.tmp
+*.log
+
+# Editor / SO / assistentes
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Saídas do pipeline (por UF, agregados, conclusões e figuras): geradas ou escritas localmente, fora do repositório
+results/
